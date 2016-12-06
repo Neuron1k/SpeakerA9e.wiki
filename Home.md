@@ -15,8 +15,8 @@ Próbki zostały przetworzone do jednego kanału (dźwięk mono).
 
 ---
 ## Ekstrakcja cech
-Z każdej próbki zostały wydobyte cechy przy pomocy współczynników "Mel-frequency cepstral" 
+Z każdej próbki zostały wydobyte cechy przy pomocy współczynników "Mel-frequency cepstral". Odczytane próbki podzielono na trzy grupy według algorytmu k-means. W ten sposób utworzono dla każdej próbki wektor 36 cech.
 
 ---
 ## Algorytm
-Wykorzystano model SVM z regresją.
+Użyto sieci neuronowej zwykłej (feed-forward)
